@@ -1,0 +1,63 @@
+.nav-bar {
+    background-color: var(--primaryColor);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.nav-bar img {
+    border-radius: 50%;
+}
+
+.nav-bar ul {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+.nav-bar ul li a {
+    color: var(--secondaryColor);
+    text-decoration: none;
+}
+
+#sobre {
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+#sobre .profile {
+    flex-direction: column;
+}
+
+#sobre .profile img {
+    border-radius: 50%;
+}
+
+#sobre .about-me {
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+}
+
+#sobre .about-me h1 {
+    margin-bottom: 15px;
+}
+
+#cards {
+    background-color: var(--secondaryColor);
+    display: inline-grid;
+    padding: 20px;
+    gap: 20px;
+    border: solid;
+}
+
+#cards .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 100px;
+}

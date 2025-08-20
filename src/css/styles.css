@@ -1,11 +1,12 @@
 * {
     padding: 0;
     margin: 0;
-    font-family: 'Courier New', Courier, monospace; 
+    font-family:  "Poppins", sans-serif;
+    font-style: normal; 
     /* change font-family later */
 }
 
 :root {
-    --primaryColor: #A83333;
+    --primaryColor: #2F639C;
     --secondaryColor: #fafafa;
 }
